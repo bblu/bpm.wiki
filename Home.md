@@ -1,12 +1,27 @@
 Welcome to the bpm wiki!
 
-# **Business**
+## **1. Business**
 
-# **System**
+## **2. System**
 
-## **MetaService**
+### **2.1 MetaService**
 
-## **UserService**
+### **2.2 UserService**
 
-### getUserMetaData
+**2.2.1 getUserMetaData**
+
+get user meta data
+GET  /users/meta | /metas/user
+
+create user
+POST /users/
+{ }
+
+update user
+POST /users/:uid
+{oldpswd:'md5str',passwd:'md5str'}
+
+
+
+
 
